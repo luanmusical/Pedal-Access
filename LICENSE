@@ -33,6 +33,15 @@ Este programa usa, em tempo de build/execução:
   Rota de fala para leitores de tela quando o NVDA não está rodando.
 - **NVDA Controller Client** - distribuído pela NV Access no SDK do NVDA, usado para enviar fala ao NVDA.
 
+Só na versão Linux, junto do programa (bibliotecas dinâmicas, que podem ser trocadas pelas do sistema):
+
+- **libnotify** (https://gitlab.gnome.org/GNOME/libnotify) - GNU Lesser General Public License v2.1.
+- **SDL2** (https://www.libsdl.org/) - zlib License.
+- **LibTIFF** (https://libtiff.gitlab.io/libtiff/) - licença LibTIFF (estilo BSD). Copyright (c) 1988-1997
+  Sam Leffler, Copyright (c) 1991-1997 Silicon Graphics, Inc. Compilada sem os módulos opcionais.
+- **libXss** (X.Org) e **libdecor** (https://gitlab.freedesktop.org/libdecor/libdecor) - licença MIT.
+- **ALSA** (alsa-lib) e **speech-dispatcher** são usados do próprio sistema, não vão junto.
+
 Parte do mapa de parâmetros SysEx do VoiceLive 3 Extreme veio de um projeto da
 comunidade (vl3x.info), usado com autorização do autor, e foi conferida e corrigida
 no pedal real e no firmware.
