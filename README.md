@@ -4,6 +4,10 @@ Painel de edição acessível por voz para as pedaleiras **TC-Helicon VoiceLive 
 
 O programa descobre sozinho qual pedal está ligado (VL3 ou VL3X) e dá acesso, por teclado e com retorno falado, ao que o pedal oferece pelo MIDI: os efeitos de voz e de guitarra, Looper, Mix, Setup, footswitches, troca e gravação de presets, presets em arquivo (.syx) e backup completo. Os menus seguem o visor do próprio pedal, e o que for mexido no pedal é anunciado na hora. Quem não usa leitor de tela pode desligar a fala.
 
+## Cartão de memória do pedal (micro SD)
+
+O VoiceLive 3 guarda o próprio sistema num cartão micro SD lá dentro; quando ele estraga, o pedal não liga. A partir da 0.3.0 o Pedal-Access faz o backup desse cartão, confere backups, grava uma cópia idêntica num cartão novo ou recria o cartão do pedal num cartão de outro tamanho, no Windows, no Mac e no Linux. Funciona também sem o pedal ligado. **Ainda não foi testado com um cartão de verdade dentro do pedal:** leia o `GUIA-CARTAO-DE-MEMORIA.txt` (na Release e dentro do pacote) antes de usar, e conte para nós como foi.
+
 ## Download
 
 Baixe a versão mais recente na aba **[Releases](../../releases)**. O pacote `Pedal-Access-Windows.zip` já vem pronto para rodar no Windows: é só extrair e abrir o `Pedal-Access.exe`. Não precisa instalar nada.
